@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'Harabara';
+    src: url('Harabara.woff2') format('woff2'),
+        url('Harabara.woff') format('woff'),
+        url('Harabara.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
